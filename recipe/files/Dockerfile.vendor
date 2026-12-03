@@ -29,7 +29,7 @@ RUN git init -q . && git remote add origin https://github.com/kubernetes-sigs/ip
     git fetch -q --depth 1 origin bfef9e5087a198b50a4124bb9ce9d2c7c99025dd && git checkout -q FETCH_HEAD && \
     test "$(git rev-parse HEAD)" = bfef9e5087a198b50a4124bb9ce9d2c7c99025dd && \
     go mod tidy -e && go mod vendor && rm -rf .git
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS debvendor
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS debvendor
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get -y --download-only --no-install-recommends dist-upgrade && \
