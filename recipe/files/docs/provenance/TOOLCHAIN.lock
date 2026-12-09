@@ -39,7 +39,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1400,
+  "chain_id": 1562,
   "dep_bumps": [
     {
       "module": "golang.org/x/net",
@@ -55,13 +55,13 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "offline_builder"
     },
     {
@@ -90,7 +90,7 @@
       "GOOS": "linux",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "commit": "6fe2579f6588feaaf44fc9f576c3f66af2c2e822",
     "commit_epoch": 1795108052,
     "go_module_root": "github.com/flannel-io/flannel",
@@ -102,9 +102,9 @@
       "license": "Apache-2.0",
       "repo": "https://github.com/kubernetes-sigs/iptables-wrappers"
     },
-    "source_date_epoch": 1796190664,
+    "source_date_epoch": 1796829780,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v0.28.11-CE-ubuntu24.04-r2 was cut (2026-12-02T05:51:04Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 6fe2579f6588, dated 2026-11-19T17:07:32Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v0.28.11-CE-ubuntu24.04-r3 was cut (2026-12-09T15:23:00Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 6fe2579f6588, dated 2026-11-19T17:07:32Z (source.commit_epoch)."
   },
   "version": "v0.28.11"
 }
