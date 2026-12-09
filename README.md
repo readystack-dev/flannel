@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannel-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannel) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannel)](https://hub.docker.com/r/readystack/flannel)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannel-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannel) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannel)](https://hub.docker.com/r/readystack/flannel) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/flannel) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # flannel: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/flannel:v0.28.11-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [v0.28.11-CE-ubuntu24.04-r3](https://github.com/readystack-dev/flannel/releases/tag/v0.28.11-CE-ubuntu24.04-r3)
-- Image: [`docker.io/readystack/flannel:v0.28.11-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/flannel/tags), manifest digest `sha256:649a3845758a825f6632eedef6d1aa5d256546f076e2872c1b371074ce13fa68`
+- Image: [`docker.io/readystack/flannel:v0.28.11-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/flannel/tags), manifest digest `sha256:fe077b4c5df0ff4b3e9e08785ef8769e33003c515ccb108b2c0f989b070816f2`
 - Product page: https://readystack.dev/products/flannel
+- Source and build recipe: https://readystack.dev/products/flannel/recipe
+- Build trail: https://readystack.dev/products/flannel/trail/v0.28.11-CE-ubuntu24.04-r3
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=flannel
 
 ## The image
@@ -26,6 +28,18 @@ flannel makes every pod's address reachable across the cluster. An agent on each
 A typical use: A team building an on-premises Kubernetes cluster needs pods on different nodes to reach each other without port mapping. flannel runs on every node, gives each node a subnet of the pod address range, and forwards pod traffic between nodes over VXLAN.
 
 From the upstream project's own description: https://github.com/flannel-io/flannel.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-09 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 106 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`flannel`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-09; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/flannel.
 
 flannel is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
