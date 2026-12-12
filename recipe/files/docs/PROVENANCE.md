@@ -1,4 +1,4 @@
-# Provenance — flannel (`v0.28.11-CE-ubuntu24.04-r3`)
+# Provenance — flannel (`v0.28.11-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796829780` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1797060245` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/flannel:v0.28.11-CE-ubuntu24.04-r3` — index digest `sha256:649a3845758a825f6632eedef6d1aa5d256546f076e2872c1b371074ce13fa68` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:fe077b4c5df0ff4b3e9e08785ef8769e33003c515ccb108b2c0f989b070816f2` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/flannel:v0.28.11-CE-ubuntu24.04-r4` — index digest `sha256:eef696948b77690ab4af96ddea7fdb531b0e7ba25a6b2df435de0bb0f50dfdb4` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:92fb7ca77a338230931493145e2394df17adbe686595586151af67e4473571c9` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/flannel:v0.28.11-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/flannel:v0.28.11-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-flannel-v0.28.11-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-flannel-v0.28.11-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/flannel/trail/v0.28.11-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-flannel-v0.28.11-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-flannel-v0.28.11-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/flannel/trail/v0.28.11-CE-ubuntu24.04-r4.
 

@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796829780,
-    "tree_hash": "sha256:6d17d1cf16a1b386f3837b856dc0821732de4fde2e2d3aaf73785cec14a7da03"
+    "source_date_epoch": 1797060245,
+    "tree_hash": "sha256:98b0ce1e8d299538c90026d496fa1e7f910690d7bb64f10c92f765d5c3f0a131"
   },
   "probe": {
     "oneshot": {
@@ -34,8 +34,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:113c5aefce91192d25888fe982c1b128565d951cfce7c47ff4dc8630a2c853ff",
-    "image_manifest_digest": "sha256:fe077b4c5df0ff4b3e9e08785ef8769e33003c515ccb108b2c0f989b070816f2",
-    "name": "docker.io/readystack/flannel:v0.28.11-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:ce43965a3d663fa916b3eb621e8db2859b7d63c8a960bb49554cb710a7bcbeb8",
+    "image_manifest_digest": "sha256:92fb7ca77a338230931493145e2394df17adbe686595586151af67e4473571c9",
+    "name": "docker.io/readystack/flannel:v0.28.11-CE-ubuntu24.04-r4"
   }
 }

@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:fe077b4c5df0ff4b3e9e08785ef8769e33003c515ccb108b2c0f989b070816f2
-config_digest=sha256:113c5aefce91192d25888fe982c1b128565d951cfce7c47ff4dc8630a2c853ff
-tag=readystack/flannel:v0.28.11-CE-ubuntu24.04-r3
+image_manifest_digest=sha256:92fb7ca77a338230931493145e2394df17adbe686595586151af67e4473571c9
+config_digest=sha256:ce43965a3d663fa916b3eb621e8db2859b7d63c8a960bb49554cb710a7bcbeb8
+tag=readystack/flannel:v0.28.11-CE-ubuntu24.04-r4
 probe_port=80
 probe_path=/
 probe_timeout=180
